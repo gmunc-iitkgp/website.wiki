@@ -13,7 +13,7 @@ Install Ruby, for windows use the [Ruby Installer](https://rubyinstaller.org/dow
 ## Install Sass
 After successfully installing Ruby, Run This command : `gem install sass --no-user-install --http-proxy http://172.16.2.30:8080` to install sass.
 
-After successfully installing sass just enter this in command prompt to checjk wether sass is installed `sass -v`. If it tells you the version of sass, you are ready to go!!!
+After successfully installing sass just enter this in command prompt to check wether sass is installed `sass -v`. If it tells you the version of sass, you are ready to go!!!
 
 ## Atom the text Editor
 
